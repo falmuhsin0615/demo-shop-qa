@@ -1,0 +1,5 @@
+pytest-playwright==0.10.0
+playwright==1.65.2
+pytest==9.2.0
+pytest-html==4.2.0
+axe-playwright-python==0.1.10
